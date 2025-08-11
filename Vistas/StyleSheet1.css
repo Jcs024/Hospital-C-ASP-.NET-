@@ -1,0 +1,133 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('img/fondo.JPEG') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    float: right;
+}
+
+
+.log-in {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.4);
+    color: #000;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+
+.log-in h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.log-in .input-txtbox {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.log-in .ddl{
+    width: 100%;
+    height: 30px;
+    margin: 30px 0;
+    background-color: transparent;
+    border: 2px solid #000;
+    border-radius: 40px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.input-txtbox .txt {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid #000;
+    border-radius: 40px;
+    font-size: 16px;
+    padding: 15px;
+}
+
+
+    .input-txtbox .txt::placeholder {
+        color: #fff;
+        font-weight: bold;
+    }
+
+.input-txtbox i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.log-in .remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: 25px 0 25px;
+}
+
+.remember-forgot .input {
+    accent-color: #fff;
+    margin-right: 3px;
+}
+
+.remember-forgot a {
+    color: #fff;
+    text-decoration: none;
+}
+
+    .remember-forgot a:hover {
+        text-decoration: underline;
+    }
+
+.log-in .button-control {
+    width: 100%;
+    height: 45px;
+    background-color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.4);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    transition-duration: 0.4s;
+}
+
+    .log-in .button-control:hover {
+        transform: scale(1.1);
+    }
+
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .register-link p a:hover {
+        text-decoration: underline;
+    }
